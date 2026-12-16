@@ -11,11 +11,17 @@ GitHub 仓库：[teemoSir/dsh-session-cost](https://github.com/teemoSir/dsh-sess
 
 ## 安装
 
+### 从 GitHub 安装
+
 1. 克隆或下载本仓库。
 2. 在 DSH 中打开 **插件 / Plugins** > **添加插件 / Add plugin**，选择本目录（包含 `package.json` 和 `cordis.patch.yml`）。
 3. 启用后，在会话的 **费用** 页签和左侧 **本机用量** 页面查看。
 
-无需构建，也没有运行时 npm 依赖。安装后如果当前页面没有立即显示新菜单，刷新一次 DSH 页面。已在 DSH 0.2.2-rc.5 上验证。
+### 从 npm 安装
+
+包名：`@teemosir/dsh-session-cost`。在 DSH 的 **插件 / Plugins** 页面通过包名安装。如果本机已经启用同一插件的旧本地版本，请先移除旧版本，避免两个版本同时出现。
+
+无需构建，也没有运行时 npm 依赖。安装后如果当前页面没有立即显示新菜单，刷新一次 DSH 页面。需要 DSH 0.2.2-rc.5 ～ 0.2.x；已在 DSH 0.2.2-rc.5 上验证。
 
 ## 在哪里看
 

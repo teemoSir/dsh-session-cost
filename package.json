@@ -1,11 +1,17 @@
 {
-  "name": "@local/dsh-session-cost",
-  "version": "1.2.0",
-  "private": true,
+  "name": "@teemosir/dsh-session-cost",
+  "version": "1.2.1",
   "type": "module",
   "description": "Adds a session Cost view and a Local usage sidebar page with today, this week, this month, and all-time CNY totals across local sessions.",
   "license": "MIT",
   "author": "teemoSir",
+  "engines": {
+    "dsh": "^0.2.2-rc.5"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/teemoSir/dsh-session-cost.git"
