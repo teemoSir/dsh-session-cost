@@ -1,0 +1,3 @@
+- insert:
+    - id: session-cost-view
+      name: '@local/dsh-session-cost'

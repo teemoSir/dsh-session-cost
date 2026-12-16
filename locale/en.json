@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session cost",
+    "description": "Adds a Cost view in each session and a Local usage sidebar page with today, this week, this month, and all-time CNY totals across local sessions. Uses DeepSeek's official price list and never reads or shows API keys."
+  }
+}

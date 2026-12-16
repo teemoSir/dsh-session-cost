@@ -1,0 +1,56 @@
+{
+  "name": "@local/dsh-session-cost",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Adds a session Cost view and a Local usage sidebar page with today, this week, this month, and all-time CNY totals across local sessions.",
+  "license": "MIT",
+  "author": "teemoSir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/teemoSir/dsh-session-cost.git"
+  },
+  "homepage": "https://github.com/teemoSir/dsh-session-cost#readme",
+  "bugs": {
+    "url": "https://github.com/teemoSir/dsh-session-cost/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cost",
+    "usage",
+    "cny"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
