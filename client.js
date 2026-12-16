@@ -7,7 +7,7 @@
  * reads credentials or calls the network.
  */
 window.__ModuleLoader__.load({
-  id: '@teemosir/dsh-session-cost',
+  id: '@luwenjun/dsh-session-cost',
   factory(require) {
     const React = require('react')
     const h = React.createElement

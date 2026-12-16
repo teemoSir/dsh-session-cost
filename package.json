@@ -1,6 +1,6 @@
 {
-  "name": "@teemosir/dsh-session-cost",
-  "version": "1.2.1",
+  "name": "@luwenjun/dsh-session-cost",
+  "version": "1.2.2",
   "type": "module",
   "description": "Adds a session Cost view and a Local usage sidebar page with today, this week, this month, and all-time CNY totals across local sessions.",
   "license": "MIT",

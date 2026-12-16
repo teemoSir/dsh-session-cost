@@ -19,7 +19,7 @@ GitHub 仓库：[teemoSir/dsh-session-cost](https://github.com/teemoSir/dsh-sess
 
 ### 从 npm 安装
 
-包名：`@teemosir/dsh-session-cost`。在 DSH 的 **插件 / Plugins** 页面通过包名安装。如果本机已经启用同一插件的旧本地版本，请先移除旧版本，避免两个版本同时出现。
+包名：`@luwenjun/dsh-session-cost`。在 DSH 的 **插件 / Plugins** 页面通过包名安装。如果本机已经启用同一插件的旧本地版本，请先移除旧版本，避免两个版本同时出现。
 
 无需构建，也没有运行时 npm 依赖。安装后如果当前页面没有立即显示新菜单，刷新一次 DSH 页面。需要 DSH 0.2.2-rc.5 ～ 0.2.x；已在 DSH 0.2.2-rc.5 上验证。
 
